@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 30% 98%;
+    --foreground: 160 50% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 50% 10%;
+    --primary: 158 64% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 94%;
+    --secondary-foreground: 160 50% 15%;
+    --muted: 150 15% 94%;
+    --muted-foreground: 160 10% 40%;
+    --accent: 158 50% 92%;
+    --accent-foreground: 160 50% 15%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 15% 88%;
+    --input: 150 15% 88%;
+    --ring: 158 64% 32%;
+    --radius: 1rem;
+  }
+  .dark {
+    --background: 160 30% 6%;
+    --foreground: 150 20% 96%;
+    --card: 160 28% 9%;
+    --card-foreground: 150 20% 96%;
+    --primary: 158 64% 45%;
+    --primary-foreground: 160 50% 8%;
+    --secondary: 160 20% 14%;
+    --secondary-foreground: 150 20% 96%;
+    --muted: 160 15% 14%;
+    --muted-foreground: 150 10% 65%;
+    --accent: 160 30% 16%;
+    --accent-foreground: 150 20% 96%;
+    --destructive: 0 62% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 160 20% 18%;
+    --input: 160 20% 18%;
+    --ring: 158 64% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+  [dir="rtl"] body {
+    font-family: "Noto Nastaliq Urdu", "Inter", sans-serif;
+  }
+}
+
+@layer utilities {
+  .safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .safe-top {
+    padding-top: max(1rem, env(safe-area-inset-top));
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

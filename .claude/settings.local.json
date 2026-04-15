@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(mv namaz-counter/.claude ./_claude_tmp)",
+      "Bash(rmdir namaz-counter:*)",
+      "Bash(cp -r _vite_tmp/app/. namaz-counter/)",
+      "Bash(rm -rf _vite_tmp _claude_tmp)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss@3 init -p)",
+      "Bash(rm -f src/App.css src/assets/react.svg public/vite.svg)",
+      "Bash(rmdir src/assets)",
+      "Bash(npm run:*)",
+      "Bash(grep -r \"http://\" /c/Users/hp/Desktop/namaz-counter/*.ts /c/Users/hp/Desktop/namaz-counter/*.tsx /c/Users/hp/Desktop/namaz-counter/vite.config.ts)",
+      "Bash(node scripts/gen-icons.mjs)",
+      "Bash(rm -rf scripts)",
+      "Bash(npm uninstall:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\hp\\Desktop\\namaz-counter\\namaz-counter"
+    ]
+  }
+}
